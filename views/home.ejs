@@ -1,0 +1,65 @@
+<%- include('partials/header.ejs') %>
+
+
+    <div class="home-page-container">
+      <div class="home-text"> 
+        <h1>Curse.com</h1> 
+        <p>Tell Us Your Craziest Work-related Stories</p>
+
+        <a href="/posts/new">+ New Post</a>
+        
+      </div>
+      <div class="home-picture"> </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--Displaying the new posts-->
+    <div class="posts">
+    <% posts.forEach(post => { %>
+      <div class="post-card">
+        <h2><%= post.title %></h2>
+        <p><%= post.content.substring(0, 100) %>...</p>
+        <small><%= post.date %></small>
+        <div>
+          <a href="/posts/<%= post.id %>">Read More</a>
+          <a href="/posts/<%= post.id %>/edit">Edit</a>
+          <form method="POST" action="/posts/<%= post.id %>/delete" style="display:inline">
+            <button type="submit">Delete</button>
+          </form>
+        </div>
+      </div>
+    <% }) %>
+  </div>
+
+  <div class="postpages-primary-container">
+    <ul>
+      <li><a href="/postpage1"> Tunde </a></li>
+      <li><a href="/postpage2"> Bolaji </a></li>
+      <li><a href="/postpage3"> Ola </a></li>
+      <li><a href="/postpage4"> Emeka </a></li>
+      <li><a href="/postpage5"> Amanda </a></li>
+      <li><a href="/postpage6"> Chiamaka </a></li>
+    </ul>
+  </div>
+  
+  <div class="post-books">
+    <ul>
+      <li> <a href="/postpage7">Think and Grow Rich</a> </li>
+      <li> <a href="/postpage8">How to win friends and influence people</a> </li>
+      <li> <a href="/postpage9">Best productive work practices</a> </li>
+      <li> <a href="/postpage10">How to Overthrow your boss</a> </li>
+    </ul>
+  </div>
+
+<%- include('partials/footer.ejs') %>

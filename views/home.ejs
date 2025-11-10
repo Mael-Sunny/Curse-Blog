@@ -1,65 +1,77 @@
 <%- include('partials/header.ejs') %>
 
 
-    <div class="home-page-container">
-      <div class="home-text"> 
-        <h1>Curse.com</h1> 
-        <p>Tell Us Your Craziest Work-related Stories</p>
+<div class="grid-container1">
+  <div class="main-text"> 
+    <h1>The Curses</h1> 
+    <p>Tell Us Your Craziest Work-related Stories</p>
 
-        <a href="/posts/new">+ New Post</a>
-        
-      </div>
-      <div class="home-picture"> </div>
-    </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!--Displaying the new posts-->
+    <a href="/posts/new">+ New Story</a>
+    
+  </div>
+  <div class="latest-story">
+    <h3>Latest Stories</h3>
+  <!--Displaying the new posts-->
     <div class="posts">
-    <% posts.forEach(post => { %>
-      <div class="post-card">
-        <h2><%= post.title %></h2>
-        <p><%= post.content.substring(0, 100) %>...</p>
-        <small><%= post.date %></small>
-        <div>
-          <a href="/posts/<%= post.id %>">Read More</a>
-          <a href="/posts/<%= post.id %>/edit">Edit</a>
+      <% posts.forEach(post => { %>
+        <div class="post-card">
+          <h4><%= post.title %></h4>
+          <p><%= post.content.substring(0, 100) %>...</p>
+          <small><%= post.date %></small>
+        <div class="post-btns">
+          <a href="/posts/<%= post.id %>"><button class="view-btn">View</button></a>
+          <a href="/posts/<%= post.id %>/edit"><button class="edit-btn">Edit</button></a>
           <form method="POST" action="/posts/<%= post.id %>/delete" style="display:inline">
-            <button type="submit">Delete</button>
+            <button class="delete-btn" type="submit">Delete</button>
           </form>
         </div>
       </div>
-    <% }) %>
-  </div>
+      <% }) %>
+    </div>
 
-  <div class="postpages-primary-container">
-    <ul>
-      <li><a href="/postpage1"> Tunde </a></li>
-      <li><a href="/postpage2"> Bolaji </a></li>
-      <li><a href="/postpage3"> Ola </a></li>
-      <li><a href="/postpage4"> Emeka </a></li>
-      <li><a href="/postpage5"> Amanda </a></li>
-      <li><a href="/postpage6"> Chiamaka </a></li>
-    </ul>
   </div>
-  
-  <div class="post-books">
-    <ul>
-      <li> <a href="/postpage7">Think and Grow Rich</a> </li>
-      <li> <a href="/postpage8">How to win friends and influence people</a> </li>
-      <li> <a href="/postpage9">Best productive work practices</a> </li>
-      <li> <a href="/postpage10">How to Overthrow your boss</a> </li>
-    </ul>
+  <div class="best-story">
+    <h3>Best Story of the Week</h3>
+  </div>
+</div>
+
+<div class="top-story-container">
+  <div class="text-box">
+    <h3>Our Top Stories</h3>
+    <p>Click to Read any of our top Stories</p>
+  </div>
+  <div class="item story-one"><p>I just got fired - by Tunde the Obedient <a href="/postpage1">View Post</a></p></div>
+  <div class="item story-two"><p>My Coworker in a Spy Movie - by Chichi <a href="/postpage2"> View Post </a></p></div>
+  <div class="item story-three"><p>My Boss Sent me an Email - by Emeka <a href="/postpage3"> View Post </a></p></div>
+  <div class="item story-four"><p>I faked an Emergency - by Ada <a href="/postpage4"> View Post </a></p></div>
+  <div class="item story-five"><p>I accidentally Replied-All - by Bode the bold <a href="/postpage5"> View Post </a></p></div>
+  <div class="item story-six"><p>Team bonding at 6AM - by Ifeoma <a href="/postpage6"> View Post </a></p></div>
+</div>
+
+
+<div class="book-section">
+
+  <h3>Our Book Suggestions</h3>
+
+<div class="post-books">
+  <div class="book-one"> 
+    <p>How to Win Friends and Influence People</p>
+    <a href="/postpage7"><button>View Summary</button></a>
+  </div>
+  <div class="book-two"> 
+    <p>Surrounded by Idiots</p>
+    <a href="/postpage8"><button>View Summary</button></a>
+  </div>
+  <div class="book-three"> 
+    <p>The Subtle Art of not giving a Fuck</p>
+    <a href="/postpage9"><button>View Summary</button></a>
+  </div>
+  <div class="book-four"> 
+    <p>Emotional Intelligence 2.0</p> 
+    <a href="/postpage10"><button>View Summary</button></a>
+  </div>
+</div>
+
   </div>
 
 <%- include('partials/footer.ejs') %>

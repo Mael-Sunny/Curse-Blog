@@ -29,7 +29,7 @@ app.get("/logout", (req, res) => {
 
 // Serving up our login page
 app.get("/login", (req, res) => {
-  res.render("../views/partials/login.ejs")
+  res.render("../views/partials/login.ejs", { userIsAuthorised })
 });
 
 // Handling the login request from the client side

@@ -1,0 +1,405 @@
+body {
+    background: linear-gradient(to right, #000000, #737373);
+    color: rgb(255, 255, 255);
+    font-family: sans-serif;
+    margin: 0px 30px;
+}
+.navigation {
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+}
+
+.nav-item1, .nav-item2, .nav-item3 {
+    text-decoration: none;
+    font-weight: bolder;
+    color:white;
+    margin-right: 5vw;
+    font-size: 20px;
+}
+.loginbutton a {
+   color: #000000;
+   text-decoration: none;
+   font-weight: bolder;
+   font-size: 20px;
+   margin-right: 5vw;
+   background-color: white;
+   padding: 5px 15px;
+   width: 80px;
+   border-radius: 3px;
+}
+
+.loginbutton {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+.grid-container1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    column-gap: 50px;
+    row-gap: 20px;
+    height: fit-content;
+    margin-bottom: 50px;
+}
+.grid-container1 .main-text {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    font-weight: bolder;
+    font-size: 1.8em;
+}
+.main-text a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bolder;
+    background-color: white;
+    padding: 10px 20px;
+    font-size: 15px;
+    width: fit-content;
+    border-radius: 10px;
+}
+
+.grid-container1 .best-story {
+    background-color: black;
+    border-radius: 5px;
+    padding: 20px;
+}
+.grid-container1 .latest-story {
+    height: fit-content;
+    background-color: black;
+    border-radius: 5px;
+    grid-row: span 2;
+    padding: 20px;
+}
+.grid-container1 .latest-story h3 {
+    text-align: center;
+}
+
+/* Styling for new story posts  */
+.posts {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.post-card {
+    box-sizing: border-box;
+    background-color: #737373;
+    padding-left: 10px;
+    max-width: 800px;
+    width: 100%;
+    border-radius: 20px;
+    padding-bottom: 10px;
+}
+.post-card button {
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 3px;
+    padding: 5px 20px;
+}
+.post-btns {
+    margin-top: 30px;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+}
+.post-btns .view-btn {
+    background-color: rgb(7, 120, 196);
+}
+.post-btns .edit-btn {
+    background-color: rgb(228, 161, 18);
+}
+.post-btns .delete-btn {
+    background-color: rgb(241, 40, 25);
+}
+
+/* Top Stories */
+
+.top-story-container {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1.5fr 1.5fr 2fr;
+    grid-template-rows: 1fr 1fr;
+    height: 70vh;
+    padding: 20px;
+    margin-bottom: 50px;
+}
+.top-story-container .text-box {
+    font-size: 1.4em;
+    grid-column: span 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.top-story-container .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    text-align: center;
+    box-sizing: border-box;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+    box-shadow: 3px 5px 5px rgba(0, 0, 0, 0.5);
+}
+.item:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+.top-story-container:hover .item:not(:hover) {
+    transform: scale(0.95);
+}
+.top-story-container .story-one {
+    background-color: #7e1a1a;
+    background-image: url("https://cdn.pixabay.com/photo/2020/11/12/16/58/worker-5736096_640.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.top-story-container .story-two {
+    background-color: #afdb10;
+    background-image: url("https://cdn.pixabay.com/photo/2018/08/05/08/20/worker-3585147_640.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.top-story-container .story-three {
+    background-color: #991ae2;
+    background-image: url("https://cdn.pixabay.com/photo/2015/07/31/16/17/hand-869322_640.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.top-story-container .story-four {
+    background-color: #b81687;
+    background-image: url("https://cdn.pixabay.com/photo/2022/05/25/22/56/woman-7221486_640.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.top-story-container .story-five {
+    background-image: url("https://cdn.pixabay.com/photo/2023/03/01/10/01/boat-7822712_640.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: #870bfc;
+}
+.top-story-container .story-six {
+    background-color: #26dfe6;
+    background-image: url("https://cdn.pixabay.com/photo/2020/09/09/14/47/man-5557864_640.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+
+/*Book Suggestion Section*/
+.book-section h3 {
+    text-align: center;
+}
+.post-books {
+    display: flex;
+    background-color: rgb(17, 16, 16);
+    justify-content: space-around;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 50px;
+}
+.post-books div {
+    height: 300px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    background-color: #737373;
+    border-radius: 10px;
+    text-align: center;
+}
+.post-books div button {
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+
+/* FOR THE CREATE POST PAGE FORM */
+.post-form-header {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.post-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+.post-form input, textarea {
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 60vw;
+    padding: 8px;
+}
+.post-form button {
+    color: #000000;
+    font-weight: bolder;
+    background-color: white;
+    padding: 10px 15px;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+/* STYLING FOR THE POST PAGES */
+.postpage-container {
+    margin-top: 12%;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    
+}
+.postpage-container h2 {
+    text-align: center;
+}
+
+
+
+/*STYLING FOR FOOTER*/
+footer {
+    border-radius: 5px;
+    padding: 3px;
+    position: relative;
+    text-align: center;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #737373;
+}
+
+
+/*STYLING FOR THE LOGIN PAGE*/
+.login-form-container {
+    height: 80vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 70vw;
+    max-width: 450px;
+    border: 2px solid #737373;
+    border-radius: 5px;
+    padding: 25px;
+}
+.login-submit-btn {
+    cursor: pointer;
+}
+
+/* OTHER SCREEN SIZES */
+@media (max-width: 768px) {
+
+    .grid-container1 {
+        display: flex;
+        flex-direction: column;
+        height: fit-content;
+    }
+    .top-story-container {
+        display: flex;
+        flex-direction: column;
+    }
+    .best-story {
+        text-align: center;
+    }
+
+    /*Book Suggestions section*/
+    .book-section h3 {
+        font-size: 1.2em;
+    }
+    .post-books {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+    .post-books div {
+        height: 250px;
+        width: 70%;
+    }
+    .post-books div button {
+        padding: 5px 8px;
+    }
+
+
+    /*Nav bar*/
+    .nav-item1, .nav-item2, .nav-item3 {
+        font-size: 1.15em;
+        margin-right: 3vw;
+    }
+
+    .loginbutton a {
+        font-size: 1.15em;
+        margin-right: 0;
+        padding: 3px 5px;
+    }
+
+    /*Main Text with New Story Button*/
+    .grid-container1 .main-text {
+        font-size: 1.4em;
+    }
+    h3 {
+        font-size: 1.15em;
+    }
+
+    .main-text a {
+        padding: 5px 10px;
+        font-size: 15px;
+    }
+
+
+    /*Latest Story Buttons*/
+    .post-card button {
+        padding: 3px 8px;
+    }
+    .post-btns {
+        margin-top: 30px;
+        gap: 10px;
+        display: flex;
+        justify-content: center;
+    }
+    .post-btns .view-btn {
+        background-color: rgb(7, 120, 196);
+    }
+    .post-btns .edit-btn {
+        background-color: rgb(228, 161, 18);
+    }
+    .post-btns .delete-btn {
+        background-color: rgb(241, 40, 25);
+    }
+
+    /*TOP STORIES*/
+    .top-story-container .text-box {
+        font-size: 1.2em;
+        text-align: center;
+    }
+    .top-story-container {
+        gap: 15px;
+        height: fit-content;
+    }
+    .top-story-container .item {
+        display: flex;
+        flex-direction: column;
+        height: 150px;
+    }
+
+}
